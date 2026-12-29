@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+    rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCS Blog</title>
+</head>
+
+<body>
+  <header class="blog-header">
+
+    <a href="index.html">
+      <h1>
+        <span class="icon-laptop"></span>
+        PCS Blog
+      </h1>
+    </a>
+    <p class="tag-line">"Insights from the people behind the business."</p>
+  </header>
+  <div id="app"></div>
+  <footer>
+    <p>&copy;2026 PCS Blog. All rights reserved.</p>
+  </footer>
+  <template id="user-card-template">
+    <div class="user-card">
+      <div class="flex-center">
+        <div intial class="user-intial"></div>
+        <h4 username class="user-name"></h4>
+      </div>
+      <div id="company-container" class="contact-container">
+        <span class="company"></span>
+        <span class="catchPhrase"></span>
+       
+      </div>
+      <div class="contact-container">
+        <div class="flex-center">
+          <span class="icon-web" aria-hidden="true"></span>
+          <a website href=''></a>
+        </div>
+        <div class="flex-center">
+          <span class="icon-phone" aria-hidden="true"></span>
+          <span phone></span>
+        </div>
+        <div class="flex-center">
+          <span class="icon-email" aria-hidden="true"></span>
+          <span email></span>
+        </div>
+      </div>
+       <span class="bs"></span>
+    </div>
+
+    </div>
+  </template>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+    rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCS Blog</title>
+</head>
+
+<body>
+  <header class="blog-header">
+    <a href="index.html">
+      <h1>
+        <span class="icon-laptop"></span>
+        PCS Blog
+      </h1>
+    </a>
+    <p class="tag-line">"Insights from the people behind the business."</p>
+  </header>
+  <div class="user-header"></div>
+  <div id="post-app"></div>
+  <footer>
+    <p>&copy;2026 PCS Blog. All rights reserved.</p>
+  </footer>
+
+  <template id="post-template">
+    <div class="post-card">
+      <h2 class="postTitle"></h2>
+      <p class="post"></p>
+      <div class="flex-center space-between">
+        <button class="commentsBtn">Show Comments</button>
+        <div>
+          <span class="icon-heart"></span>
+          <span class="icon-repost"></span>
+          <span class="icon-bookmark"></span>
+        </div>
+      </div>
+      <div class="comments"></div>
+    </div>
+  </template>
+
+  <template id="comment-template">
+    <div class="comment-card">
+      <h3 class="name-comment"></h3>
+      <p class="body-comment"></p>
+      <div class="email-comment"></div>
+    </div>
+  </template>
+  <script type="module" src="/src/post.ts"></script>
+</body>
+
+</html>
