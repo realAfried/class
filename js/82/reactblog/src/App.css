@@ -1,0 +1,396 @@
+body {
+  background-color: #f4f6fa;
+  margin: 0%;
+  font-family: "Inter", sans-serif;
+
+}
+
+.user-header {
+  font-size: 2em;
+  padding: .8rem;
+  background-color: #dbeafe;
+  color: #1f2937;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: "Merriweather", serif;
+  font-weight: bold;
+  /* text-decoration: underline; */
+}
+
+
+#app {
+  /* border: 1px black solid; */
+  margin: auto;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  width: 90%;
+  max-width: 1200px;
+  gap: 1em;
+
+}
+
+.user-card {
+  margin-top: 1em;
+  height: 15em;
+  background-color: #ffffff;
+  border-radius: 15px;
+  color: #1f2937;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: .75px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  ;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+}
+
+footer {
+  background-color: #1f2937;
+  color: #dbeafe;
+  height: 3em;
+  text-align: center;
+  margin-top: 1em;
+  padding: .3px;
+}
+
+.blog-header {
+  box-sizing: border-box;
+  margin: 0%;
+  background-color: #1f2937;
+  height: 5em;
+  font-family: "Merriweather", serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* margin-bottom: 1em; */
+
+  h1{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+}
+
+.tag-line {
+  color: #9ca3af;
+  margin-right: 20px;
+  font-style: italic;
+
+  @media (max-width: 600px) {
+    display: none;
+  }
+}
+
+.blog-header a {
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  color: #dbeafe;
+  margin: 10px;
+
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:active {
+    color: #9dc2f2;
+
+  }
+}
+
+a {
+  text-decoration: none;
+}
+
+.contact-container {
+  /* border-top: 1px black dotted; */
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  margin-bottom: 2px;
+
+  a {
+    text-decoration: none;
+  }
+
+  /* a {
+    color: #2563eb;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      color: #1d4ed8;
+    }
+  } */
+
+}
+
+.flex-center {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.user-name {
+  /* display: inline-block; */
+  text-align: center;
+  font-family: "Merriweather", serif;
+  font-size: 1.3em;
+  margin: 0;
+
+}
+
+
+.user-intial {
+  /* box-sizing: border-box; */
+  font-weight: bold;
+  font-size: 2em;
+  background-color: #2563eb;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  margin: 0;
+  font-family: "Merriweather", serif;
+}
+
+.bs {
+  border-top: #e5e7eb solid .5px;
+  padding-top: .75em;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #9ca3af;
+  font-size: small;
+}
+
+.company {
+  font-size: large;
+  margin-bottom: 5px;
+}
+
+.catchPhrase {
+  font-style: italic;
+}
+
+#post-app {
+  margin: auto;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+
+}
+
+.post-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.postTitle {
+  font-family: "Merriweather", serif;
+  margin: 0;
+  color: #1f2937;
+}
+
+.post {
+  line-height: 1.6;
+  color: #4b5563;
+  padding-bottom: .75em;
+  border-bottom: #e5e7eb solid .5px;
+}
+
+.commentsBtn {
+  border-radius: 5px;
+  background-color: #1f2937;
+  color: #dbeafe;
+  border: none;
+  padding: 8px;
+  width: 150px;
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+
+  &:hover {
+    transform: scale(1.02);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+
+}
+
+.comments {
+  border-left: #dbeafe solid 3px;
+  /* margin-top: .75em; */
+  padding-left: 3%;
+
+}
+
+.comment-card {
+  border-top: #e5e7eb solid .5px;
+  padding: .75em;
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+}
+
+.comment-card:first-child {
+  margin-top: .75em;
+}
+
+.body-comment {
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+
+}
+
+.name-comment {
+  font-family: "Merriweather", serif;
+  margin: 0;
+  font-size: 1em;
+}
+
+.email-comment {
+  color: #6b7280;
+  font-size: .9em;
+}
+.realtive {
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  ;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+}
+.card-link {
+  position: absolute;
+  inset: 0;     
+  z-index: 1;
+}
+.card-external {
+  position: relative;
+  z-index: 2;
+}
+/* Web by Saeedworks
+Source: https://www.svgrepo.com/svg/474090/web/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://dribbble.com/saeedworks
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+.icon-web {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%3E%0A%3Cg%20id%3D%22style%3Dfill%22%3E%0A%3Cg%20id%3D%22web%22%3E%0A%3Cg%20id%3D%22Vector%22%3E%0A%3Cpath%20d%3D%22M15.3222%2010.383C15.3796%2010.9457%2015.4125%2011.4903%2015.4125%2012C15.4125%2012.9541%2015.2972%2014.0315%2015.1208%2015.1208C14.0315%2015.2972%2012.9541%2015.4125%2012%2015.4125C11.0502%2015.4125%209.97313%2015.2975%208.87911%2015.1205C8.70281%2014.0312%208.5875%2012.954%208.5875%2012C8.5875%2011.4905%208.62039%2010.9458%208.67789%2010.383C9.82608%2010.5668%2010.9715%2010.6875%2012%2010.6875C13.0286%2010.6875%2014.174%2010.5668%2015.3222%2010.383Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M16.8752%2010.0994C16.9462%2010.7579%2016.9875%2011.399%2016.9875%2012C16.9875%2012.8769%2016.8997%2013.8389%2016.7599%2014.8153C18.7425%2014.4016%2020.575%2013.8731%2021.5567%2013.5722C21.8739%2013.475%2021.9986%2013.4363%2022.1658%2013.3694C22.2494%2013.336%2022.326%2013.302%2022.4259%2013.2543C22.4748%2012.843%2022.5%2012.4244%2022.5%2012C22.5%2010.878%2022.324%209.79714%2021.9982%208.78346L21.9133%208.81017C20.8868%209.12245%2018.9652%209.6745%2016.8752%2010.0994Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M21.4017%207.31948C20.3698%207.63221%2018.579%208.14039%2016.6599%208.53603C16.2178%205.84926%2015.443%203.16951%2015.0702%201.95598C17.8422%202.80227%2020.1273%204.76467%2021.4017%207.31948Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M15.1117%208.82229C14.0253%208.99781%2012.9513%209.1125%2012%209.1125C11.0487%209.1125%209.97477%208.99781%208.88843%208.8223C9.30471%206.28005%2010.0478%203.68306%2010.4278%202.44333C10.525%202.12606%2010.5637%202.00144%2010.6306%201.83418C10.664%201.75062%2010.698%201.67398%2010.7457%201.57414C11.157%201.52518%2011.5756%201.5%2012%201.5C12.4434%201.5%2012.8803%201.52748%2013.3093%201.58083C13.3184%201.61564%2013.3268%201.64679%2013.3351%201.67626C13.3597%201.76333%2013.3982%201.8857%2013.4628%202.09104L13.4696%202.11261C13.7935%203.14223%2014.6519%206.01401%2015.1117%208.82229Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M7.34004%208.536C7.7801%205.86107%208.54986%203.19576%208.92192%201.98181L8.92983%201.95597C6.15777%202.80225%203.8727%204.76465%202.59835%207.31946C3.63018%207.63219%205.42095%208.14036%207.34004%208.536Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M2.00184%208.78345C1.67598%209.79714%201.5%2010.878%201.5%2012C1.5%2012.4389%201.52693%2012.8715%201.57923%2013.2963L1.74471%2013.3515L1.74603%2013.3519L1.74765%2013.3525L1.74879%2013.3528C1.80205%2013.3705%203.36305%2013.886%205.41878%2014.3975C5.99886%2014.5418%206.61307%2014.6844%207.24006%2014.8151C7.10025%2013.8388%207.0125%2012.8769%207.0125%2012C7.0125%2011.3988%207.05374%2010.7577%207.12472%2010.0994C5.03428%209.67436%203.11218%209.12212%202.08597%208.80989L2.07883%208.80771L2.00184%208.78345Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M12%2016.9875C12.8769%2016.9875%2013.8389%2016.8997%2014.8153%2016.7599C14.4016%2018.7425%2013.8731%2020.575%2013.5722%2021.5566C13.475%2021.8739%2013.4363%2021.9985%2013.3694%2022.1658C13.336%2022.2494%2013.302%2022.326%2013.2543%2022.4259C12.843%2022.4748%2012.4244%2022.5%2012%2022.5C11.5756%2022.5%2011.157%2022.4748%2010.7457%2022.4259C10.698%2022.326%2010.664%2022.2494%2010.6306%2022.1658C10.5637%2021.9986%2010.525%2021.8739%2010.4278%2021.5567C10.1269%2020.5751%209.59846%2018.7427%209.18478%2016.7603C10.1579%2016.8996%2011.1201%2016.9875%2012%2016.9875Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M5.0385%2015.9259C3.73853%2015.6024%202.63135%2015.2775%201.95597%2015.0702C2.97258%2018.4002%205.59982%2021.0274%208.92983%2022.044L8.92192%2022.0182C8.59705%2020.9582%207.96897%2018.7917%207.52191%2016.4784C6.6525%2016.3103%205.80722%2016.1171%205.0385%2015.9259Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M22.0182%2015.0781C20.9582%2015.403%2018.7915%2016.0311%2016.4781%2016.4781C16.0311%2018.7915%2015.403%2020.9581%2015.0781%2022.0182L15.0702%2022.044C18.4002%2021.0274%2021.0274%2018.4002%2022.044%2015.0702L22.0182%2015.0781Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3Cpath%20d%3D%22M1.6103%2013.323C1.64665%2013.3277%201.67628%2013.3327%201.68611%2013.3349C1.69472%2013.337%201.70821%2013.3406%201.7131%2013.3419L1.72391%2013.345L1.72973%2013.3468L1.73585%2013.3487L1.74098%2013.3503C1.7381%2013.3494%201.67976%2013.3348%201.6103%2013.323Z%22%20fill%3D%22%232563eb%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fg%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+}
+
+
+/* Phone2 by brankic1979
+Source: https://www.svgrepo.com/svg/485845/phone2/
+License: PD — https://www.svgrepo.com/page/licensing/#PD
+Author/source link: https://brankic1979.com/
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+
+.icon-phone {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22%237c3aed%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%3E%0A%3Ctitle%3Ephone2%3C%2Ftitle%3E%0A%3Cpath%20d%3D%22M26%2032h-21c-1.105%200-2-0.896-2-2v-24c0-1.105%200.895-2%202-2v24c0%201.104%200.896%202%202%202h4c1.105%200%202-0.896%202-2v-24h13c1.105%200%202%200.896%202%202v24c0%201.104-0.895%202-2%202zM21%2029h2v-2h-2v2zM21%2026h2v-2h-2v2zM21%2023h2v-2h-2v2zM21%2020h2v-2h-2v2zM18%2029h2v-2h-2v2zM18%2026h2v-2h-2v2zM18%2023h2v-2h-2v2zM18%2020h2v-2h-2v2zM26%207c0-0.553-0.447-1-1-1h-9c-0.552%200-1%200.447-1%201v4c0%200.552%200.448%201%201%201h9c0.553%200%201-0.448%201-1v-4zM26%2018h-2v2h2v-2zM26%2021h-2v2h2v-2zM26%2024h-2v2h2v-2zM26%2027h-2v2h2v-2zM11%2029h-4c-0.552%200-1-0.447-1-1v-25c0-0.553%200.448-1%201-1h1.938v-2h1.062v2h1c0.552%200%201%200.447%201%201v25c0%200.553-0.448%201-1%201z%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+/* Email by Wordpress
+Source: https://www.svgrepo.com/svg/447356/email/
+License: GPL — https://www.svgrepo.com/page/licensing/#GPL
+Author/source link: https://github.com/wordpress/dashicons
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+.icon-email {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20fill%3D%22%23059669%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2020%2020%22%3E%0A%0A%3Crect%20x%3D%220%22%20fill%3D%22none%22%20width%3D%2220%22%20height%3D%2220%22%2F%3E%0A%0A%3Cg%3E%0A%0A%3Cpath%20d%3D%22M3.87%204h13.25C18.37%204%2019%204.59%2019%205.79v8.42c0%201.19-.63%201.79-1.88%201.79H3.87c-1.25%200-1.88-.6-1.88-1.79V5.79c0-1.2.63-1.79%201.88-1.79zm6.62%208.6l6.74-5.53c.24-.2.43-.66.13-1.07-.29-.41-.82-.42-1.17-.17l-5.7%203.86L4.8%205.83c-.35-.25-.88-.24-1.17.17-.3.41-.11.87.13%201.07z%22%2F%3E%0A%0A%3C%2Fg%3E%0A%0A%3C%2Fsvg%3E");
+}
+
+
+
+/* Laptop/write icon - Uploaded to: SVG Repo, www.svgrepo.com */
+.icon-laptop {
+  display: inline-block;
+  width: 1.75em;
+  height: 1.75em;
+  color: azure;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22%23dbeafe%22%20viewBox%3D%22-5.25%203.05%20605%20605%22%3E%3Cg%20transform%3D%22translate(256%20256)%20scale(-1%201)%20rotate(45)%20translate(-256%20-256)%22%3E%3Cpath%20d%3D%22M93.238%2C220.968h172.463c4.466%2C0%2C8.084-3.619%2C8.084-8.084s-3.618-8.084-8.084-8.084H93.238%20c-4.466%2C0-8.084%2C3.619-8.084%2C8.084S88.772%2C220.968%2C93.238%2C220.968z%22%2F%3E%3Cpath%20d%3D%22M93.238%2C177.853h97.01c4.466%2C0%2C8.084-3.619%2C8.084-8.084s-3.618-8.084-8.084-8.084h-97.01%20c-4.466%2C0-8.084%2C3.619-8.084%2C8.084S88.772%2C177.853%2C93.238%2C177.853z%22%2F%3E%3Cpath%20d%3D%22M114.796%2C398.282h280.253c16.344%2C0%2C29.642-13.298%2C29.642-29.642v-91.082c0-5.206-1.371-10.333-3.968-14.822%20c-2.233-3.865-7.179-5.189-11.044-2.953c-3.866%2C2.233-5.188%2C7.179-2.953%2C11.044c1.176%2C2.034%2C1.797%2C4.362%2C1.797%2C6.732v91.082%20c0%2C7.43-6.044%2C13.474-13.474%2C13.474H114.796c-7.43%2C0-13.474-6.044-13.474-13.474v-91.082c0-7.43%2C6.044-13.474%2C13.474-13.474%20h150.905c4.466%2C0%2C8.084-3.619%2C8.084-8.084c0-4.466-3.618-8.084-8.084-8.084H114.796c-16.344%2C0-29.642%2C13.298-29.642%2C29.642%20v91.082C85.154%2C384.984%2C98.452%2C398.282%2C114.796%2C398.282z%22%2F%3E%3Cpath%20d%3D%22M477.068%2C412.237c1.684-5.067%2C2.596-10.484%2C2.596-16.11V158.989c0-28.231-22.969-51.2-51.2-51.2h-45.81V29.642%20C382.653%2C13.298%2C369.355%2C0%2C353.01%2C0h-21.558c-16.344%2C0-29.642%2C13.298-29.642%2C29.642v78.147H83.537%20c-28.231%2C0-51.2%2C22.969-51.2%2C51.2v237.137c0%2C5.627%2C0.912%2C11.043%2C2.596%2C16.11C14.43%2C419.065%2C0%2C438.368%2C0%2C460.8%20C0%2C489.031%2C22.969%2C512%2C51.2%2C512h409.6c28.231%2C0%2C51.2-22.969%2C51.2-51.2C512%2C438.368%2C497.57%2C419.065%2C477.068%2C412.237z%20M317.979%2C29.642c0-7.430%2C6.044-13.474%2C13.474-13.474h21.558c7.43%2C0%2C13.474%2C6.044%2C13.474%2C13.474v13.474h-48.505V29.642z%20M366.484%2C59.284v188.632h-16.168V59.284H366.484z%20M317.979%2C59.284h16.168v188.632h-16.168V59.284z%20M317.979%2C264.084h48.505%20v20.66c0%2C0.579-0.192%2C1.153-0.539%2C1.617l-21.558%2C28.743c-0.704%2C0.938-1.652%2C1.078-2.156%2C1.078c-0.503%2C0-1.452-0.14-2.156-1.078%20l-21.557-28.741c-0.348-0.466-0.54-1.040-0.54-1.619V264.084z%20M48.505%2C158.989c0-19.317%2C15.715-35.032%2C35.032-35.032h218.274%20v37.726h-57.667c-4.466%2C0-8.084%2C3.619-8.084%2C8.084s3.618%2C8.084%2C8.084%2C8.084h57.667v106.892c0%2C4.053%2C1.339%2C8.071%2C3.773%2C11.318%20l21.558%2C28.743c3.596%2C4.796%2C9.096%2C7.545%2C15.091%2C7.545c5.994%2C0%2C11.495-2.75%2C15.091-7.545l21.559-28.745%20c2.433-3.244%2C3.772-7.263%2C3.772-11.316v-63.776h33.954c4.466%2C0%2C8.084-3.619%2C8.084-8.084s-3.619-8.084-8.084-8.084h-33.954%20v-26.947h33.954c4.466%2C0%2C8.084-3.619%2C8.084-8.084s-3.619-8.084-8.084-8.084h-33.954v-37.726h45.81%20c19.317%2C0%2C35.032%2C15.715%2C35.032%2C35.032v237.137c0%2C19.317-15.715%2C35.032-35.032%2C35.032H83.537%20c-19.317%2C0-35.032-15.715-35.032-35.032V158.989z%20M460.8%2C495.832H51.2c-19.317%2C0-35.032-15.715-35.032-35.032%20c0-16.257%2C11.071-30.113%2C26.426-33.963c9.349%2C12.434%2C24.222%2C20.49%2C40.943%2C20.490h344.926c16.72%2C0%2C31.594-8.056%2C40.943-20.49%20c15.355%2C3.85%2C26.426%2C17.707%2C26.426%2C33.963C495.832%2C480.117%2C480.117%2C495.832%2C460.8%2C495.832z%22%2F%3E%3Cpath%20d%3D%22M235.52%2C463.495h-1.078c-4.466%2C0-8.084%2C3.618-8.084%2C8.084c0%2C4.466%2C3.618%2C8.084%2C8.084%2C8.084h1.078%20c4.466%2C0%2C8.084-3.618%2C8.084-8.084C243.604%2C467.113%2C239.986%2C463.495%2C235.52%2C463.495z%22%2F%3E%3Cpath%20d%3D%22M433.853%2C463.495H272.168c-4.466%2C0-8.084%2C3.618-8.084%2C8.084c0%2C4.466%2C3.618%2C8.084%2C8.084%2C8.084h161.684%20c4.466%2C0%2C8.084-3.618%2C8.084-8.084C441.937%2C467.113%2C438.318%2C463.495%2C433.853%2C463.495z%22%2F%3E%3Cpath%20d%3D%22M202.105%2C463.495h-1.078c-4.466%2C0-8.084%2C3.618-8.084%2C8.084c0%2C4.466%2C3.618%2C8.084%2C8.084%2C8.084h1.078%20c4.466%2C0%2C8.084-3.618%2C8.084-8.084C210.189%2C467.113%2C206.571%2C463.495%2C202.105%2C463.495z%22%2F%3E%3Cpath%20d%3D%22M164.379%2C463.495H78.147c-4.466%2C0-8.084%2C3.618-8.084%2C8.084c0%2C4.466%2C3.618%2C8.084%2C8.084%2C8.084h86.232%20c4.466%2C0%2C8.084-3.618%2C8.084-8.084C172.463%2C467.113%2C168.845%2C463.495%2C164.379%2C463.495z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+
+/* Heart by Dazzle UI
+Source: https://www.svgrepo.com/svg/532473/heart/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://dazzleui.gumroad.com/l/dazzleiconsfree
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-heart {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%3E%0A%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M12%206.00019C10.2006%203.90317%207.19377%203.2551%204.93923%205.17534C2.68468%207.09558%202.36727%2010.3061%204.13778%2012.5772C5.60984%2014.4654%2010.0648%2018.4479%2011.5249%2019.7369C11.6882%2019.8811%2011.7699%2019.9532%2011.8652%2019.9815C11.9483%2020.0062%2012.0393%2020.0062%2012.1225%2019.9815C12.2178%2019.9532%2012.2994%2019.8811%2012.4628%2019.7369C13.9229%2018.4479%2018.3778%2014.4654%2019.8499%2012.5772C21.6204%2010.3061%2021.3417%207.07538%2019.0484%205.17534C16.7551%203.2753%2013.7994%203.90317%2012%206.00019Z%22%20stroke%3D%22%23000000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+
+/* Repost by Steve Schoger
+Source: https://www.svgrepo.com/svg/348786/repost/
+License: PD — https://www.svgrepo.com/page/licensing/#PD
+Author/source link: https://www.zondicons.com/
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-repost {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M5%204a2%202%200%200%200-2%202v6H0l4%204%204-4H5V6h7l2-2H5zm10%204h-3l4-4%204%204h-3v6a2%202%200%200%201-2%202H6l2-2h7V8z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+/* Bookmark by Ankush Syal
+Source: https://www.svgrepo.com/svg/520557/bookmark/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://www.figma.com/@syalankush
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+/* Bookmark by Dazzle UI
+Source: https://www.svgrepo.com/svg/533035/bookmark/
+License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+Author/source link: https://dazzleui.gumroad.com/l/dazzleiconsfree
+ Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  */
+/* <span class="icon" aria-hidden="true"></span> */
+.icon-bookmark {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%3E%0A%3Cpath%20d%3D%22M5%206.2C5%205.07989%205%204.51984%205.21799%204.09202C5.40973%203.71569%205.71569%203.40973%206.09202%203.21799C6.51984%203%207.07989%203%208.2%203H15.8C16.9201%203%2017.4802%203%2017.908%203.21799C18.2843%203.40973%2018.5903%203.71569%2018.782%204.09202C19%204.51984%2019%205.07989%2019%206.2V21L12%2016L5%2021V6.2Z%22%20stroke%3D%22%23000000%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E");
+}
