@@ -6,6 +6,7 @@ import { useState, useEffect } from 'react';
 import RecipeList from './RecipeList';
 // import Input from './Input';
 import Input2 from './Input2';
+import Input3 from './Input3';
 
 export default function App() {
   const [recipes, setRecipes] = useState([]);
@@ -60,7 +61,7 @@ export default function App() {
       {addButton && <Input2 onAddRecipe={handleAddRecipe}/>} */}
 
       {addButton
-        ? <Input2 onAddRecipe={handleAddRecipe} />
+        ? <Input3 onAddRecipe={handleAddRecipe} />
         : <button onClick={() => setaddButton(true)}>add a new recipe</button>}
     </>
   )
